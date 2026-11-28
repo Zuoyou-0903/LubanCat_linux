@@ -11,7 +11,7 @@ This repository contains the source code I wrote while learning Linux driver dev
 ## Development Environment
 
 - **Hardware**: LubanCat 5 (v2) board
-- **OS**: Ubuntu (Official LubanCat system)
+- **OS**: Ubuntu20.04 (Official LubanCat system)
 - **Tools**: Git, Cross-compilation toolchain, Text editors, etc.
 
 ## Notes
